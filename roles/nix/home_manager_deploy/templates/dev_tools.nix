@@ -15,6 +15,7 @@ with pkgs;
   clippy
   rust-analyzer
   rustfmt
+  cargo-deny
 
   # Python
   ruff
