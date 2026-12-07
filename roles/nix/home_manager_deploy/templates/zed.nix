@@ -140,7 +140,10 @@ in
         ];
       };
       lsp = {
-        rust-analyzer.initialization_options.check.command = "clippy";
+        rust-analyzer.initialization_options.check = {
+          command = "clippy";
+          features = "all";
+        };
         nixd = nix_lsp_settings;
         coverage-lsp.settings = {
           hit = "00dd000a";
