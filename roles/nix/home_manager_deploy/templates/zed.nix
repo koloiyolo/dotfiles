@@ -33,6 +33,11 @@ let
         enable_thinking = false;
       }
       {
+        provider = "llama.cpp";
+        model = "unsloth/Qwen4-35B-A3B-GGUF";
+        enable_thinking = true;
+      }
+      {
         effort = "high";
         enable_thinking = true;
         provider = "openai-subscribed";
@@ -52,8 +57,17 @@ let
         # File discovery
         { pattern = ''^find\s+[^;&|]*$''; }
       ];
+      fetch.always_allow = [
+        { pattern = ''^https?://docs\.rs''; }
+        { pattern = ''^https?://api\.github\.com''; }
+      ];
       skill.default = "allow";
       "mcp:mcp-server-gitlab:list_issues".default = "allow";
+      "mcp:mcp-server-gitlab:get_repository_tree".default = "allow";
+      "mcp:mcp-server-gitlab:list_commits".default = "allow";
+      "mcp:mcp-server-gitlab:list_merge_request_diffs".default = "allow";
+      "mcp:mcp-server-gitlab:get_commit_diff".default = "allow";
+      "mcp:mcp-server-gitlab:get_commit".default = "allow";
       "mcp:mcp-server-gitlab:my_issues".default = "allow";
       "mcp:mcp-server-gitlab:whoami".default = "allow";
       "mcp:mcp-server-gitlab:mr_discussions".default = "allow";
@@ -102,6 +116,7 @@ in
       "coverage-lsp"
       "xml"
       "html"
+      "gitlab-ci-ls"
       "mcp-server-github"
       "mcp-server-gitlab"
     ];
