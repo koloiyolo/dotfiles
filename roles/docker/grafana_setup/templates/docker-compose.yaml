@@ -24,7 +24,7 @@ services:
 
   tempo:
     container_name: "{{ grafana_setup_tempo_container }}"
-    image: grafana/tempo:3.1.1
+    image: grafana/tempo:3.1.2
     restart: unless-stopped
     volumes:
       - ./data/tempo:/var/lib/tempo:rw
