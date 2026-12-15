@@ -5,6 +5,8 @@ home_manager_deploy_files:
   - src: dev_tools.nix
   - src: helix.nix
   - src: zed.nix
+  - src: skills/gitlab-focused-review.md
+  - src: skills/github-focused-review.md
   - src: spotify.nix
   - src: space_tools.nix
   - src: gnome.nix

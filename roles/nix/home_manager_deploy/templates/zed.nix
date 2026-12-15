@@ -72,7 +72,6 @@ let
       "mcp:mcp-server-gitlab:whoami".default = "allow";
       "mcp:mcp-server-gitlab:mr_discussions".default = "allow";
       "mcp:mcp-server-gitlab:list_merge_request_changed_files".default = "allow";
-      "mcp:mcp-server-gitlab:create_merge_request_thread".default = "allow";
       "mcp:mcp-server-gitlab:get_merge_request_file_diff".default = "allow";
       "mcp:mcp-server-gitlab:get_file_contents".default = "allow";
       "mcp:mcp-server-gitlab:get_merge_request_diffs".default = "allow";
@@ -99,6 +98,11 @@ in
   home.sessionVariables = {
     LOCAL_NOTEBOOK_DEV = "1";
   };
+
+  home.file.".agents/skills/gitlab-focused-review/SKILL.md".source =
+    ./skills/gitlab-focused-review.md;
+  home.file.".agents/skills/github-focused-review/SKILL.md".source =
+    ./skills/github-focused-review.md;
 
   programs.zed-editor = {
     enable = true;

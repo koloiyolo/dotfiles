@@ -1,4 +1,12 @@
 ---
+- name: Ensure nested home-manager template directories exist
+  ansible.builtin.file:
+    path: "{{ ansible_facts.env.HOME }}/.config/home-manager/{{ (item.mv | default(item.src, true)) | dirname }}"
+    state: directory
+    mode: "0755"
+  loop: "{{ home_manager_deploy_files }}"
+  when: (item.mv | default(item.src, true)) | dirname != "."
+
 - name: Copy home-manager home.nix file to the target directory
   ansible.builtin.template:
     src: "{{ item.src }}"
