@@ -6,8 +6,8 @@
     (pkgs.callPackage (pkgs.fetchFromGitHub {
       owner = "koloiyolo";
       repo = "ccsds_parsers";
-      rev = "2c99d9a7d16dda71b2abb07c21e0e17036deb58e";
-      hash = "sha256-UniyuBBiarAcvITvO577GjEUXhDdcU1dB9AqNRlBus0=";
+      rev = "4273a6e5b6b5477370f6c61a3877f10aeedeed1d";
+      hash = "sha256-9YGh8+GUlnVz5DNWeWmtAq8oXcgCgW6rzR8EOWfBoXI=";
     }) { })
   ];
 }
