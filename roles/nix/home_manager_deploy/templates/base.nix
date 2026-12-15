@@ -92,5 +92,6 @@
     ./fish.nix
     ./helix.nix
     ./git.nix
+    ./btop.nix
   ];
 }

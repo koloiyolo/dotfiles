@@ -8,6 +8,7 @@ home_manager_deploy_files:
   - src: git.nix
   - src: helix.nix
   - src: dev_tools.nix
+  - src: btop.nix
 
   - src: base_home.nix
     mv: home.nix
