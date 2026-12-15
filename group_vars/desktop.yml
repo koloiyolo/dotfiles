@@ -2,6 +2,7 @@ home_manager_deploy_files:
   - src: base.nix
   - src: fish.nix
   - src: git.nix
+  - src: btop.nix
   - src: dev_tools.nix
   - src: helix.nix
   - src: zed.nix
