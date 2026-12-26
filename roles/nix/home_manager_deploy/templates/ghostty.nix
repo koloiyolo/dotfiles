@@ -10,7 +10,8 @@
         "ssh-env"
       ];
       term = "xterm-256color";
-      window-width = 60;
+      window-width = 80;
+      window-height = 30;
     };
   };
 }
