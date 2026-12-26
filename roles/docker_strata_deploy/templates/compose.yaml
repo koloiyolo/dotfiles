@@ -1,7 +1,7 @@
 services:
   strata:
     container_name: strata
-    image: ghcr.io/niko1221/strata:0.2.24-cuda13
+    image: ghcr.io/niko1221/strata:0.2.43-cuda13
     restart: unless-stopped
     devices:
       - nvidia.com/gpu=all
@@ -22,6 +22,8 @@ services:
       API_KEY: "{{ docker_strata_deploy_api_key }}"
       VISION: "{{ docker_strata_deploy_vision }}"
       CONTEXT: "{{ docker_strata_deploy_context }}"
+      PRESET: "{{ docker_strata_deploy_preset }}"
+      LOOP: "{{ docker_strata_deploy_loop }}"
 
 volumes:
   data:

@@ -2,6 +2,8 @@ docker_strata_deploy_directory: "{{ ansible_facts['env']['HOME'] }}/strata"
 docker_strata_deploy_service_port: 8080
 docker_strata_deploy_api_key: "none"
 docker_strata_deploy_vision: "off"
-docker_strata_deploy_context: "96k"
-docker_strata_deploy_model: inkling-2-mini
-docker_strata_deploy_quant: SQ-10
+docker_strata_deploy_context: "160k"
+docker_strata_deploy_preset: qwen4-35b-a3b-compact
+docker_strata_deploy_model: qwen4-35b-a3b
+docker_strata_deploy_quant: Compact
+docker_strata_deploy_loop: "on"
