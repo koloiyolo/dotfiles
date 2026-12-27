@@ -3,8 +3,8 @@
 with pkgs;
 [
   pre-commit
-  devenv
   gcc
+  cmake
 
   just-lsp
   just
