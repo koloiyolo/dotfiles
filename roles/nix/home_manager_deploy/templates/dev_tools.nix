@@ -8,6 +8,7 @@ with pkgs;
 
   just-lsp
   just
+  gitlab-ci-ls
 
   # Rust
   cargo
@@ -16,6 +17,7 @@ with pkgs;
   rust-analyzer
   rustfmt
   cargo-deny
+  cargo-fuzz
 
   # Python
   ruff

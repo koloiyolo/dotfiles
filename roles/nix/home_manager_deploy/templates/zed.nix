@@ -120,6 +120,7 @@ in
       "coverage-lsp"
       "xml"
       "html"
+      "just"
       "gitlab-ci-ls"
       "mcp-server-github"
       "mcp-server-gitlab"
